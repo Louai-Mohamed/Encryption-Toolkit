@@ -1,4 +1,4 @@
-# Multi-Algorithm Encryption & Decryption GUI
+ # Multi-Algorithm Encryption & Decryption GUI
 
 Professional, educational project that demonstrates multiple classic and modern
 cryptographic algorithms through two interfaces: a Python/Tkinter graphical
@@ -20,7 +20,7 @@ purposes.
 Requirements:
 - Python 3.x (for the GUI)
 - A C++ toolchain (MSYS2 / MinGW-w64 or Visual Studio Build Tools) if you
-	want to compile and use the C++ engine.
+  want to compile and use the C++ engine.
 
 Run the Python GUI:
 
@@ -57,10 +57,10 @@ Visual Studio Build Tools and re-run `build_cpp.bat`.
 
 Notes:
 - The Python implementation does not depend on external cryptography libraries —
-	algorithms are implemented from first principles for learning.
+  algorithms are implemented from first principles for learning.
 - If `crypto_engine.exe` is present in the same folder as `security_project.py`,
-	the Python GUI will offload heavy operations to the C++ engine automatically;
-	otherwise the GUI uses the internal Python implementations.
+  the Python GUI will offload heavy operations to the C++ engine automatically;
+  otherwise the GUI uses the internal Python implementations.
 
 ## Usage Examples
 
@@ -88,17 +88,17 @@ MD5, SHA-1, or SHA-256.
 ## Integration: Python GUI ↔ C++ Engine
 
 - The GUI detects `crypto_engine.exe` at runtime and will execute it as a
-	subprocess to perform algorithms when available. This provides a performance
-	comparison between interpreted and compiled implementations.
+  subprocess to perform algorithms when available. This provides a performance
+  comparison between interpreted and compiled implementations.
 - Keep `crypto_engine.exe` next to `security_project.py` to enable this mode.
 
 ## Development & Building
 
 - To rebuild the C++ engine on Windows, run `build_cpp.bat`. This script is
-	configured to use a common MinGW toolchain; adjust as needed for other
-	compilers.
+  configured to use a common MinGW toolchain; adjust as needed for other
+  compilers.
 - The repository intentionally avoids linking against external crypto
-	libraries so the implementation remains self-contained and educational.
+  libraries so the implementation remains self-contained and educational.
 
 ## Security Considerations
 
@@ -107,17 +107,17 @@ real-world security or production systems — they are for demonstration only.
 
 - Passwords or keys stored in `db` files or examples are not secure.
 - The RSA implementation is for teaching and uses small primes; it is not
-	secure for production use.
+  secure for production use.
 - Hash outputs are standard, but the overall system does not provide secure
-	authentication, secure key management, or networked encryption protections.
+  authentication, secure key management, or networked encryption protections.
 
 ## Troubleshooting
 
 - If `build_cpp.bat` reports "no compiler found", install MSYS2 / MinGW-w64
-	or Visual Studio Build Tools and re-run the script.
+  or Visual Studio Build Tools and re-run the script.
 - If the GUI appears unresponsive when calling the C++ engine, ensure the
-	executable has correct permissions and that the GUI is spawning subprocesses
-	correctly on your platform.
+  executable has correct permissions and that the GUI is spawning subprocesses
+  correctly on your platform.
 
 ## Contributing
 
@@ -125,7 +125,7 @@ Contributions are welcome. Suggested improvements:
 
 - Tests for each algorithm to verify correctness across edge cases.
 - A secure, production-ready backend using established crypto libraries if the
-	intent is to harden this project for real use (not recommended in this repo).
+  intent is to harden this project for real use (not recommended in this repo).
 
 Please open a pull request with descriptive tests and rationale.
 
